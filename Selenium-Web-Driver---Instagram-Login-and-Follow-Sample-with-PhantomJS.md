@@ -4,4 +4,4 @@ Basically it uses PhantomJS and WebDriver to Login to Instagram and Follow an ac
 
 Here is the place which must be modified before starting the console application.
 
-![Values to Configure](http://prntscr.com/b9xe0a)
+![Values to Configure](http://image.prntscr.com/image/839a9582013f4943b266ce5f8cc9669c.png)
