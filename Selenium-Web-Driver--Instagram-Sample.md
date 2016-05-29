@@ -1,6 +1,6 @@
 This is a basic sample written with C# for you guys to see how does Selenium Web Driver and PhantomJS works.
 
-Basically the project uses PhantomJS and WebDriver to Login to Instagram and Follow an account which you guys have provided.
+Basically the project uses PhantomJS and WebDriver to Login to Instagram and Follow an account.
 
 Here is the place which must be modified before starting the console application.
 
